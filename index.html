@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notes Keeper App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SECTION -->
+<div id="loginSection" class="container">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- APP SECTION -->
+<div id="appSection" class="container" style="display:none;">
+    <h2>Notes Keeper</h2>
+    <p id="profile"></p>
+    <button id="logoutBtn" onclick="logout()">Logout</button>
+
+    <!-- CREATE NOTE -->
+    <h3>Create Note</h3>
+    <input type="text" id="noteTitle" placeholder="Title">
+    <textarea id="noteContent" placeholder="Write your note..."></textarea>
+    <button onclick="addNote()">Save Note</button>
+
+    <!-- SEARCH -->
+    <h3>Search Notes</h3>
+    <input type="text" id="searchInput" placeholder="Search..." onkeyup="searchNotes()">
+
+    <!-- NOTES LIST -->
+    <h3>All Notes</h3>
+    <div id="notesContainer"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

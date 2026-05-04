@@ -1,0 +1,95 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+    margin: 0;
+    padding: 20px;
+    color: #fff;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #ccc;
+}
+
+textarea {
+    height: 110px;
+    resize: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #6c5ce7, #00cec9);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 10px #00cec9;
+}
+
+#logoutBtn {
+    background: linear-gradient(135deg, #ff7675, #d63031);
+}
+
+.note {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 12px;
+    margin-top: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.note:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.note h4 {
+    margin: 0;
+    color: #00cec9;
+}
+
+.note p {
+    color: #dfe6e9;
+}
+
+.actions button {
+    width: auto;
+    padding: 5px 10px;
+    margin-right: 5px;
+    font-size: 12px;
+    background: #636e72;
+}
+
+.actions button:hover {
+    background: #00cec9;
+}
